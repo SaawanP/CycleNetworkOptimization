@@ -1,0 +1,212 @@
+
+Gurobi 13.0.0 (win64) logging started Sun Nov 23 12:10:29 2025
+
+Set parameter LogFile to value "gurobi/[11286].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 9344 rows, 9672 columns and 22348 nonzeros (Min)
+Model fingerprint: 0x8ed804c0
+Model has 6668 linear objective coefficients
+Variable types: 4836 continuous, 4836 integer (4836 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 8e+04]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e-04, 1e+00]
+Presolve removed 6157 rows and 5205 columns
+Presolve time: 0.09s
+Presolved: 3187 rows, 4467 columns, 8934 nonzeros
+Variable types: 2233 continuous, 2234 integer (2234 binary)
+
+Root relaxation: objective 1.688784e+05, 3563 iterations, 0.09 seconds (0.05 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 168878.387    0  927          - 168878.387      -     -    2s
+H    0     0                    215886.17201 168878.387  21.8%     -    2s
+H    0     0                    215874.55219 168878.387  21.8%     -    3s
+H    0     0                    215846.73112 168878.387  21.8%     -    3s
+H    0     0                    215797.13935 168878.387  21.7%     -    3s
+H    0     0                    215762.49294 168878.387  21.7%     -    3s
+H    0     0                    215423.23559 168878.387  21.6%     -    4s
+H    0     0                    215276.36493 168878.387  21.6%     -    4s
+H    0     0                    215255.18645 168878.387  21.5%     -    4s
+H    0     0                    215177.41710 168878.387  21.5%     -    4s
+H    0     0                    215168.16279 168878.387  21.5%     -    4s
+H    0     0                    215146.70067 168878.387  21.5%     -    4s
+H    0     0                    214927.78809 168878.387  21.4%     -    4s
+H    0     0                    214837.97585 168878.387  21.4%     -    4s
+H    0     0                    214346.15419 200599.379  6.41%     -    5s
+     0     0 200711.954    0  894 214346.154 200711.954  6.36%     -    5s
+H    0     0                    213253.47622 200711.954  5.88%     -    5s
+H    0     0                    213228.58784 200711.954  5.87%     -    5s
+H    0     0                    213217.72152 200711.954  5.87%     -    5s
+H    0     0                    213171.71998 200711.954  5.84%     -    5s
+H    0     0                    213006.53895 200711.954  5.77%     -    5s
+H    0     0                    212952.46944 200711.954  5.75%     -    5s
+H    0     0                    212939.53845 200711.954  5.74%     -    5s
+H    0     0                    212938.84719 200711.954  5.74%     -    5s
+H    0     0                    212926.58381 200711.954  5.74%     -    5s
+     0     0 202633.727    0  873 212926.584 202633.727  4.83%     -    6s
+     0     0 202633.727    0  852 212926.584 202633.727  4.83%     -    6s
+     0     0 202633.727    0  860 212926.584 202633.727  4.83%     -    6s
+     0     0 202633.727    0  854 212926.584 202633.727  4.83%     -    6s
+     0     0 202633.727    0  856 212926.584 202633.727  4.83%     -    6s
+     0     0 204530.402    0  983 212926.584 204530.402  3.94%     -    7s
+H    0     0                    210980.35362 204587.922  3.03%     -    7s
+H    0     0                    210640.34906 204587.922  2.87%     -    7s
+H    0     0                    210431.31726 204587.922  2.78%     -    7s
+     0     0 204991.147    0  836 210431.317 204991.147  2.59%     -    7s
+     0     0 205179.716    0  905 210431.317 205179.716  2.50%     -    7s
+     0     0 205272.101    0  860 210431.317 205272.101  2.45%     -    7s
+     0     0 205282.511    0  886 210431.317 205282.511  2.45%     -    7s
+     0     0 206136.663    0  965 210431.317 206136.663  2.04%     -    9s
+     0     0 206222.651    0  929 210431.317 206222.651  2.00%     -    9s
+     0     0 206279.801    0 1007 210431.317 206279.801  1.97%     -    9s
+     0     0 206489.739    0  886 210431.317 206489.739  1.87%     -   10s
+     0     0 206493.558    0  886 210431.317 206493.558  1.87%     -   10s
+     0     0 206493.558    0  886 210431.317 206493.558  1.87%     -   10s
+H    0     0                    210395.46533 206493.558  1.85%     -   11s
+H    0     0                    209917.50534 206493.558  1.63%     -   11s
+H    0     0                    209886.57565 206493.558  1.62%     -   11s
+H    0     0                    209872.07021 206493.558  1.61%     -   11s
+H    0     0                    209353.88601 206493.558  1.37%     -   12s
+H    0     0                    208660.82693 206493.558  1.04%     -   12s
+H    0     0                    208488.31102 206493.558  0.96%     -   12s
+H    0     0                    208426.16908 206493.558  0.93%     -   12s
+
+Cutting planes:
+  Learned: 14
+  Gomory: 19
+  Cover: 763
+  Implied bound: 128
+  Clique: 722
+  MIR: 198
+  Flow cover: 430
+  Flow path: 46
+  Network: 575
+  RLT: 3
+  Relax-and-lift: 148
+
+Explored 1 nodes (7605 simplex iterations) in 12.23 seconds (1.02 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 10: 208426 208488 208661 ... 210640
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 2.084261690811e+05, best bound 2.064935583092e+05, gap 0.9272%
+
+User-callback calls 2374, time in user-callback 0.05 sec
+
+Gurobi 13.0.0 (win64) logging started Tue Nov 25 18:30:51 2025
+
+Set parameter LogFile to value "gurobi/[11286].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 9344 rows, 9672 columns and 22348 nonzeros (Min)
+Model fingerprint: 0x8ed804c0
+Model has 6668 linear objective coefficients
+Variable types: 4836 continuous, 4836 integer (4836 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 8e+04]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e-04, 1e+00]
+Presolve removed 6157 rows and 5205 columns
+Presolve time: 0.03s
+Presolved: 3187 rows, 4467 columns, 8934 nonzeros
+Variable types: 2233 continuous, 2234 integer (2234 binary)
+
+Root relaxation: objective 1.688784e+05, 3563 iterations, 0.04 seconds (0.05 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 168878.387    0  927          - 168878.387      -     -    0s
+H    0     0                    215886.17201 168878.387  21.8%     -    0s
+H    0     0                    215874.55219 168878.387  21.8%     -    0s
+H    0     0                    215846.73112 168878.387  21.8%     -    0s
+H    0     0                    215797.13935 168878.387  21.7%     -    0s
+H    0     0                    215762.49294 168878.387  21.7%     -    0s
+H    0     0                    215423.23559 168878.387  21.6%     -    0s
+H    0     0                    215276.36493 168878.387  21.6%     -    0s
+H    0     0                    215255.18645 168878.387  21.5%     -    0s
+H    0     0                    215177.41710 168878.387  21.5%     -    0s
+H    0     0                    215168.16279 168878.387  21.5%     -    0s
+H    0     0                    215146.70067 168878.387  21.5%     -    0s
+H    0     0                    214927.78809 168878.387  21.4%     -    0s
+H    0     0                    214837.97585 168878.387  21.4%     -    0s
+H    0     0                    214346.15419 200599.379  6.41%     -    0s
+     0     0 200711.954    0  894 214346.154 200711.954  6.36%     -    0s
+H    0     0                    213253.47622 200711.954  5.88%     -    0s
+H    0     0                    213228.58784 200711.954  5.87%     -    0s
+H    0     0                    213217.72152 200711.954  5.87%     -    0s
+H    0     0                    213171.71998 200711.954  5.84%     -    0s
+H    0     0                    213006.53895 200711.954  5.77%     -    0s
+H    0     0                    212952.46944 200711.954  5.75%     -    0s
+H    0     0                    212939.53845 200711.954  5.74%     -    0s
+H    0     0                    212938.84719 200711.954  5.74%     -    0s
+H    0     0                    212926.58381 200711.954  5.74%     -    0s
+     0     0 202633.727    0  873 212926.584 202633.727  4.83%     -    1s
+     0     0 202633.727    0  852 212926.584 202633.727  4.83%     -    1s
+     0     0 202633.727    0  860 212926.584 202633.727  4.83%     -    1s
+     0     0 202633.727    0  854 212926.584 202633.727  4.83%     -    1s
+     0     0 202633.727    0  856 212926.584 202633.727  4.83%     -    1s
+     0     0 204530.402    0  983 212926.584 204530.402  3.94%     -    1s
+H    0     0                    210980.35362 204587.922  3.03%     -    1s
+H    0     0                    210640.34906 204587.922  2.87%     -    1s
+H    0     0                    210431.31726 204587.922  2.78%     -    1s
+     0     0 204991.147    0  836 210431.317 204991.147  2.59%     -    1s
+     0     0 205179.716    0  905 210431.317 205179.716  2.50%     -    1s
+     0     0 205272.101    0  860 210431.317 205272.101  2.45%     -    1s
+     0     0 205282.511    0  886 210431.317 205282.511  2.45%     -    1s
+     0     0 206136.663    0  965 210431.317 206136.663  2.04%     -    1s
+     0     0 206222.651    0  929 210431.317 206222.651  2.00%     -    1s
+     0     0 206279.801    0 1007 210431.317 206279.801  1.97%     -    1s
+     0     0 206489.739    0  886 210431.317 206489.739  1.87%     -    2s
+     0     0 206493.558    0  886 210431.317 206493.558  1.87%     -    2s
+     0     0 206493.558    0  886 210431.317 206493.558  1.87%     -    2s
+H    0     0                    210395.46533 206493.558  1.85%     -    2s
+H    0     0                    209917.50534 206493.558  1.63%     -    2s
+H    0     0                    209886.57565 206493.558  1.62%     -    2s
+H    0     0                    209872.07021 206493.558  1.61%     -    2s
+H    0     0                    209353.88601 206493.558  1.37%     -    2s
+H    0     0                    208660.82693 206493.558  1.04%     -    2s
+H    0     0                    208488.31102 206493.558  0.96%     -    2s
+H    0     0                    208426.16908 206493.558  0.93%     -    2s
+
+Cutting planes:
+  Learned: 14
+  Gomory: 19
+  Cover: 763
+  Implied bound: 128
+  Clique: 722
+  MIR: 198
+  Flow cover: 430
+  Flow path: 46
+  Network: 575
+  RLT: 3
+  Relax-and-lift: 148
+
+Explored 1 nodes (7605 simplex iterations) in 2.75 seconds (1.02 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 10: 208426 208488 208661 ... 210640
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 2.084261690811e+05, best bound 2.064935583092e+05, gap 0.9272%
+
+User-callback calls 1421, time in user-callback 0.01 sec

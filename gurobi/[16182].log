@@ -1,0 +1,57 @@
+
+Gurobi 13.0.0 (win64) logging started Sun Nov 23 15:29:26 2025
+
+Set parameter LogFile to value "gurobi/[16182].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 1174 rows, 1192 columns and 2768 nonzeros (Min)
+Model fingerprint: 0xc96b498d
+Model has 808 linear objective coefficients
+Variable types: 596 continuous, 596 integer (596 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 7e+04]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [5e-03, 1e+00]
+Presolve removed 689 rows and 534 columns
+Presolve time: 0.01s
+Presolved: 485 rows, 658 columns, 1318 nonzeros
+Variable types: 328 continuous, 330 integer (330 binary)
+
+Root relaxation: objective 1.774916e+05, 493 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 177491.629    0  156          - 177491.629      -     -    0s
+H    0     0                    185558.99601 177491.629  4.35%     -    0s
+H    0     0                    185525.12930 177491.629  4.33%     -    0s
+H    0     0                    185412.48709 177491.629  4.27%     -    0s
+
+Cutting planes:
+  Learned: 22
+  Gomory: 64
+  Cover: 43
+  Implied bound: 102
+  Clique: 118
+  MIR: 74
+  Flow cover: 116
+  Flow path: 78
+  Network: 141
+  Relax-and-lift: 73
+
+Explored 1 nodes (493 simplex iterations) in 0.12 seconds (0.03 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 3: 185412 185525 185559 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 1.854124870921e+05, best bound 1.836203346739e+05, gap 0.9666%
+
+User-callback calls 430, time in user-callback 0.00 sec

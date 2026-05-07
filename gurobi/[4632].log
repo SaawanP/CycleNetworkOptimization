@@ -1,0 +1,54 @@
+
+Gurobi 13.0.0 (win64) logging started Sun Nov 23 01:32:04 2025
+
+Set parameter LogFile to value "gurobi/[4632].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 5452 rows, 5554 columns and 12890 nonzeros (Min)
+Model fingerprint: 0x20cf818d
+Model has 3772 linear objective coefficients
+Variable types: 2777 continuous, 2777 integer (2777 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e-04, 1e+00]
+Presolve removed 3299 rows and 2616 columns
+Presolve time: 0.03s
+Presolved: 2153 rows, 2938 columns, 5878 nonzeros
+Variable types: 1468 continuous, 1470 integer (1470 binary)
+
+Root relaxation: objective 6.164060e+05, 2228 iterations, 0.03 seconds (0.02 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 616405.950    0  684          - 616405.950      -     -    0s
+H    0     0                    635130.08028 616405.950  2.95%     -    0s
+H    0     0                    635083.92243 616405.950  2.94%     -    0s
+
+Cutting planes:
+  Learned: 19
+  Gomory: 11
+  Cover: 343
+  Implied bound: 2
+  Clique: 507
+  MIR: 1
+  Flow cover: 135
+  Network: 90
+
+Explored 1 nodes (2228 simplex iterations) in 0.67 seconds (0.17 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 2: 635084 635130 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 6.350839224270e+05, best bound 6.326425013904e+05, gap 0.3844%
+
+User-callback calls 607, time in user-callback 0.00 sec

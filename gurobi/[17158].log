@@ -1,0 +1,57 @@
+
+Gurobi 13.0.0 (win64) logging started Sun Nov 23 23:49:49 2025
+
+Set parameter LogFile to value "gurobi/[17158].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 2972 rows, 3060 columns and 7080 nonzeros (Min)
+Model fingerprint: 0x4da62d02
+Model has 2100 linear objective coefficients
+Variable types: 1530 continuous, 1530 integer (1530 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [4e-01, 1e+06]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e-03, 1e+00]
+Presolve removed 1603 rows and 1176 columns
+Presolve time: 0.03s
+Presolved: 1369 rows, 1884 columns, 3768 nonzeros
+Variable types: 942 continuous, 942 integer (942 binary)
+
+Root relaxation: objective 1.460124e+06, 1391 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1460124.35    0  426          - 1460124.35      -     -    0s
+H    0     0                    1491090.9604 1460124.35  2.08%     -    0s
+H    0     0                    1491077.2357 1460124.35  2.08%     -    0s
+H    0     0                    1490675.3777 1464879.94  1.73%     -    0s
+
+Cutting planes:
+  Learned: 3
+  Gomory: 110
+  Cover: 256
+  Implied bound: 38
+  Clique: 309
+  MIR: 3
+  Flow cover: 38
+  Flow path: 31
+  Network: 252
+  Relax-and-lift: 29
+
+Explored 1 nodes (1391 simplex iterations) in 0.79 seconds (0.09 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 3: 1.49068e+06 1.49108e+06 1.49109e+06 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 1.490675377651e+06, best bound 1.485633794153e+06, gap 0.3382%
+
+User-callback calls 429, time in user-callback 0.00 sec

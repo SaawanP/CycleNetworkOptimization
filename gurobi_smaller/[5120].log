@@ -1,0 +1,58 @@
+
+Gurobi 13.0.0 (win64) logging started Tue Dec  2 21:32:49 2025
+
+Set parameter LogFile to value "gurobi_smaller/[5120].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 94 rows, 94 columns and 218 nonzeros (Min)
+Model fingerprint: 0xd65d438c
+Model has 64 linear objective coefficients
+Variable types: 47 continuous, 47 integer (47 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+03, 8e+07]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [7e-02, 1e+00]
+Found heuristic solution: objective 3.396356e+08
+Presolve removed 64 rows and 54 columns
+Presolve time: 0.00s
+Presolved: 30 rows, 40 columns, 80 nonzeros
+Variable types: 20 continuous, 20 integer (20 binary)
+
+Root relaxation: objective 2.398383e+08, 21 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2.3984e+08    0    9 3.3964e+08 2.3984e+08  29.4%     -    0s
+H    0     0                    3.193445e+08 2.3984e+08  24.9%     -    0s
+H    0     0                    3.148442e+08 2.3984e+08  23.8%     -    0s
+H    0     0                    3.127097e+08 2.3984e+08  23.3%     -    0s
+     0     0          -    0      3.1271e+08 3.1188e+08  0.26%     -    0s
+
+Cutting planes:
+  Gomory: 2
+  Cover: 3
+  Implied bound: 7
+  Clique: 10
+  MIR: 5
+  Flow cover: 6
+  Flow path: 5
+  Network: 12
+  Relax-and-lift: 5
+
+Explored 1 nodes (34 simplex iterations) in 0.03 seconds (0.00 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 4: 3.1271e+08 3.14844e+08 3.19345e+08 3.39636e+08 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 3.127097225461e+08, best bound 3.118819048149e+08, gap 0.2647%
+
+User-callback calls 303, time in user-callback 0.00 sec

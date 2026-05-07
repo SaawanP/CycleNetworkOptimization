@@ -1,0 +1,56 @@
+
+Gurobi 13.0.0 (win64) logging started Mon Nov 24 00:57:43 2025
+
+Set parameter LogFile to value "gurobi/[16031].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 5370 rows, 5450 columns and 12662 nonzeros (Min)
+Model fingerprint: 0xd544ed6c
+Model has 3688 linear objective coefficients
+Variable types: 2725 continuous, 2725 integer (2725 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [6e-01, 5e+05]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [5e-04, 1e+00]
+Presolve removed 3011 rows and 2252 columns
+Presolve time: 0.04s
+Presolved: 2359 rows, 3198 columns, 6398 nonzeros
+Variable types: 1598 continuous, 1600 integer (1600 binary)
+
+Root relaxation: objective 8.831379e+05, 2562 iterations, 0.03 seconds (0.03 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 883137.885    0  760          - 883137.885      -     -    0s
+H    0     0                    915026.52921 883137.885  3.48%     -    0s
+H    0     0                    914981.48764 883137.885  3.48%     -    0s
+H    0     0                    914931.73019 883137.885  3.47%     -    0s
+H    0     0                    914917.09590 883137.885  3.47%     -    1s
+
+Cutting planes:
+  Learned: 46
+  Gomory: 7
+  Cover: 179
+  Clique: 470
+  MIR: 3
+  Flow cover: 229
+  Network: 183
+  Relax-and-lift: 1
+
+Explored 1 nodes (2562 simplex iterations) in 2.12 seconds (0.25 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 4: 914917 914932 914981 915027 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 9.149170958961e+05, best bound 9.113669415014e+05, gap 0.3880%
+
+User-callback calls 802, time in user-callback 0.01 sec

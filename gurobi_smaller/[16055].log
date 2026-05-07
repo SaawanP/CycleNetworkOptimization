@@ -1,0 +1,61 @@
+
+Gurobi 13.0.0 (win64) logging started Tue Dec  2 22:01:40 2025
+
+Set parameter LogFile to value "gurobi_smaller/[16055].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 928 rows, 934 columns and 2174 nonzeros (Min)
+Model fingerprint: 0x264fe4c5
+Model has 628 linear objective coefficients
+Variable types: 467 continuous, 467 integer (467 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [6e+01, 1e+08]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e-03, 1e+00]
+Presolve removed 613 rows and 510 columns
+Presolve time: 0.01s
+Presolved: 315 rows, 424 columns, 848 nonzeros
+Variable types: 212 continuous, 212 integer (212 binary)
+Found heuristic solution: objective 3.558551e+09
+
+Root relaxation: objective 2.086282e+09, 308 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2.0863e+09    0  102 3.5586e+09 2.0863e+09  41.4%     -    0s
+H    0     0                    3.441852e+09 2.0863e+09  39.4%     -    0s
+H    0     0                    3.384315e+09 2.0863e+09  38.4%     -    0s
+H    0     0                    3.382258e+09 2.0863e+09  38.3%     -    0s
+H    0     0                    3.340558e+09 2.0863e+09  37.5%     -    0s
+H    0     0                    3.305312e+09 2.0863e+09  36.9%     -    0s
+H    0     0                    3.305303e+09 2.9254e+09  11.5%     -    0s
+
+Cutting planes:
+  Learned: 26
+  Gomory: 95
+  Cover: 16
+  Implied bound: 95
+  Clique: 181
+  MIR: 88
+  Flow cover: 136
+  Flow path: 82
+  Network: 229
+  Relax-and-lift: 68
+
+Explored 1 nodes (308 simplex iterations) in 0.19 seconds (0.04 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 7: 3.3053e+09 3.30531e+09 3.34056e+09 ... 3.55855e+09
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 3.305303326123e+09, best bound 3.305117259810e+09, gap 0.0056%
+
+User-callback calls 573, time in user-callback 0.00 sec

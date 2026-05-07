@@ -1,0 +1,58 @@
+
+Gurobi 13.0.0 (win64) logging started Tue Dec  2 22:01:12 2025
+
+Set parameter LogFile to value "gurobi_smaller/[19039].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 412 rows, 418 columns and 970 nonzeros (Min)
+Model fingerprint: 0x64178703
+Model has 284 linear objective coefficients
+Variable types: 209 continuous, 209 integer (209 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [3e+02, 4e+08]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e-02, 1e+00]
+Presolve removed 313 rows and 282 columns
+Presolve time: 0.00s
+Presolved: 99 rows, 136 columns, 272 nonzeros
+Variable types: 68 continuous, 68 integer (68 binary)
+
+Root relaxation: objective 1.299415e+09, 102 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1.2994e+09    0   30          - 1.2994e+09      -     -    0s
+H    0     0                    2.102673e+09 1.2994e+09  38.2%     -    0s
+H    0     0                    2.029519e+09 1.2994e+09  36.0%     -    0s
+H    0     0                    2.009031e+09 1.2994e+09  35.3%     -    0s
+     0     0 1.9654e+09    0    6 2.0090e+09 1.9654e+09  2.17%     -    0s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 6
+  Cover: 4
+  Implied bound: 10
+  Clique: 17
+  MIR: 3
+  Flow cover: 6
+  Flow path: 4
+  Network: 9
+  Relax-and-lift: 8
+
+Explored 1 nodes (173 simplex iterations) in 0.04 seconds (0.00 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 3: 2.00903e+09 2.02952e+09 2.10267e+09 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 2.009030782989e+09, best bound 2.009030782989e+09, gap 0.0000%
+
+User-callback calls 630, time in user-callback 0.00 sec

@@ -1,0 +1,86 @@
+
+Gurobi 13.0.0 (win64) logging started Mon Dec  1 20:02:55 2025
+
+Set parameter LogFile to value "gurobi_smaller/[4379].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.001
+
+Optimize a model with 3472 rows, 3520 columns and 8180 nonzeros (Min)
+Model fingerprint: 0x5cba7921
+Model has 2380 linear objective coefficients
+Variable types: 1760 continuous, 1760 integer (1760 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [3e+02, 7e+08]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e-03, 1e+00]
+Presolve removed 2123 rows and 1690 columns
+Presolve time: 0.02s
+Presolved: 1349 rows, 1830 columns, 3662 nonzeros
+Variable types: 914 continuous, 916 integer (916 binary)
+
+Root relaxation: objective 1.062118e+10, 1564 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1.0621e+10    0  434          - 1.0621e+10      -     -    0s
+H    0     0                    2.350759e+10 1.0621e+10  54.8%     -    0s
+H    0     0                    2.338808e+10 1.0621e+10  54.6%     -    0s
+H    0     0                    2.337321e+10 1.0621e+10  54.6%     -    0s
+H    0     0                    2.337149e+10 1.0621e+10  54.6%     -    0s
+H    0     0                    2.291691e+10 1.0621e+10  53.7%     -    0s
+H    0     0                    2.290634e+10 1.0621e+10  53.6%     -    0s
+H    0     0                    2.270339e+10 1.0621e+10  53.2%     -    0s
+H    0     0                    2.258354e+10 1.0621e+10  53.0%     -    0s
+H    0     0                    2.219654e+10 1.0621e+10  52.1%     -    0s
+H    0     0                    2.217364e+10 1.0621e+10  52.1%     -    0s
+H    0     0                    2.154391e+10 1.1545e+10  46.4%     -    0s
+     0     0 1.9980e+10    0  261 2.1544e+10 1.9980e+10  7.26%     -    0s
+H    0     0                    2.126631e+10 1.9980e+10  6.05%     -    0s
+     0     0 2.0650e+10    0  385 2.1266e+10 2.0650e+10  2.90%     -    0s
+H    0     0                    2.123924e+10 2.0650e+10  2.77%     -    0s
+     0     0 2.0650e+10    0  379 2.1239e+10 2.0650e+10  2.77%     -    0s
+     0     0 2.0650e+10    0  379 2.1239e+10 2.0650e+10  2.77%     -    0s
+H    0     0                    2.123686e+10 2.0650e+10  2.76%     -    0s
+     0     0 2.0890e+10    0  127 2.1237e+10 2.0890e+10  1.63%     -    0s
+H    0     0                    2.105656e+10 2.0892e+10  0.78%     -    0s
+     0     0 2.0894e+10    0   79 2.1057e+10 2.0894e+10  0.77%     -    0s
+     0     0 2.0971e+10    0  129 2.1057e+10 2.0971e+10  0.41%     -    0s
+H    0     0                    2.104578e+10 2.0971e+10  0.36%     -    1s
+     0     0 2.0971e+10    0  143 2.1046e+10 2.0971e+10  0.36%     -    1s
+     0     0 2.0971e+10    0   38 2.1046e+10 2.0971e+10  0.36%     -    1s
+H    0     0                    2.101545e+10 2.0971e+10  0.21%     -    1s
+H    0     0                    2.100886e+10 2.0971e+10  0.18%     -    1s
+     0     0 2.0975e+10    0   60 2.1009e+10 2.0975e+10  0.16%     -    1s
+     0     0 2.0979e+10    0   52 2.1009e+10 2.0979e+10  0.14%     -    1s
+     0     0          -    0      2.1009e+10 2.0993e+10  0.08%     -    1s
+
+Cutting planes:
+  Learned: 29
+  Gomory: 18
+  Cover: 144
+  Implied bound: 109
+  Clique: 202
+  MIR: 55
+  Flow cover: 114
+  Flow path: 44
+  Network: 131
+  Relax-and-lift: 83
+  BQP: 13
+  PSD: 12
+
+Explored 1 nodes (4336 simplex iterations) in 1.37 seconds (0.30 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 10: 2.10089e+10 2.10154e+10 2.10458e+10 ... 2.15439e+10
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 2.100885769282e+10, best bound 2.099276931614e+10, gap 0.0766%
+
+User-callback calls 672, time in user-callback 0.01 sec

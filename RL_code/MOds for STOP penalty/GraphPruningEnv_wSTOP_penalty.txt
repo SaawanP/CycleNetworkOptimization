@@ -1,0 +1,66 @@
+
+
+class GraphPruningEnv:
+
+
+    def __init__(
+	#... (same)
+        stop_penalty_coeff: float = 0.001,   # NEW: Stop Penalty Coeff: c for p_stop = c * num_valid
+
+        **J_kwargs,                  # extra args for compute_J_obj (Z_min/Z_max, OD set P, etc.)
+    ):
+
+	#... (same)
+        self.stop_penalty_coeff = stop_penalty_coeff   
+
+
+	
+    # --------------------------
+    # step(): apply action
+    # --------------------------
+    def step(self, action: int):
+
+	# ... (same)
+	# MOdify the STOP branch only
+
+
+        # -----------------------------
+        # 1) STOP action
+        # -----------------------------
+        if action == self.stop_action:
+            # J_prev is the J from the previous step
+            J_prev = self.J_curr
+
+            # Recompute metrics at the current state s_t
+            J_now, F_val, T_val, C_val = self.gm.compute_metrics(self.w, **self.J_kwargs)
+
+            # Number of valid edges at STOP state
+            num_valid = len(self.gm.valid_removals())
+            p_stop = self.stop_penalty_coeff * num_valid
+
+            if self.reward_mode == "dense":
+                # Potential-based shaping + STOP penalty
+                # r = (J_now - J_prev) - p_stop
+                reward = float((J_now - J_prev) - p_stop)
+            elif self.reward_mode == "sparse":
+                # Sparse: terminal reward is J_now minus penalty
+                reward = float(J_now - p_stop)
+            else:
+                raise ValueError(f"Unknown reward_mode: {self.reward_mode}")
+
+            # Update current J to new value
+            self.J_curr = J_now
+
+            info["stopped"] = True
+            info["Termination_Criteria"] = "STOP"
+            done = True
+
+            obs = self._make_obs()
+            info["J_obj"] = J_now
+            info["F"] = F_val
+            info["T"] = T_val
+            info["C"] = C_val
+
+            return obs, reward, done, info
+
+	# Rest of Code is the same, unless you did some more modifications to get GNN data format

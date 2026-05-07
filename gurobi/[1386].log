@@ -1,0 +1,55 @@
+
+Gurobi 13.0.0 (win64) logging started Sun Nov 23 09:58:48 2025
+
+Set parameter LogFile to value "gurobi/[1386].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 7730 rows, 7902 columns and 18322 nonzeros (Min)
+Model fingerprint: 0xf77ff143
+Model has 5384 linear objective coefficients
+Variable types: 3951 continuous, 3951 integer (3951 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 3e+05]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [3e-04, 1e+00]
+Presolve removed 4679 rows and 3720 columns
+Presolve time: 0.04s
+Presolved: 3051 rows, 4182 columns, 8366 nonzeros
+Variable types: 2090 continuous, 2092 integer (2092 binary)
+
+Root relaxation: objective 1.236739e+06, 3381 iterations, 0.05 seconds (0.04 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1236738.54    0  960          - 1236738.54      -     -    0s
+H    0     0                    1282430.1645 1236738.54  3.56%     -    0s
+H    0     0                    1282257.9843 1236738.54  3.55%     -    0s
+H    0     0                    1282011.4911 1236738.54  3.53%     -    1s
+
+Cutting planes:
+  Learned: 41
+  Gomory: 5
+  Cover: 183
+  Clique: 591
+  MIR: 2
+  Flow cover: 276
+  Network: 53
+  Relax-and-lift: 2
+
+Explored 1 nodes (3381 simplex iterations) in 1.53 seconds (0.29 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 3: 1.28201e+06 1.28226e+06 1.28243e+06 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 1.282011491090e+06, best bound 1.273057329070e+06, gap 0.6984%
+
+User-callback calls 1190, time in user-callback 0.00 sec

@@ -1,0 +1,57 @@
+
+Gurobi 13.0.0 (win64) logging started Sat Nov 22 14:31:20 2025
+
+Set parameter LogFile to value "gurobi/[19041].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 1886 rows, 1914 columns and 4446 nonzeros (Min)
+Model fingerprint: 0x6db95a91
+Model has 1296 linear objective coefficients
+Variable types: 957 continuous, 957 integer (957 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [3e+00, 6e+04]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e-03, 1e+00]
+Presolve removed 1438 rows and 1299 columns
+Presolve time: 0.01s
+Presolved: 448 rows, 615 columns, 1230 nonzeros
+Variable types: 307 continuous, 308 integer (308 binary)
+
+Root relaxation: objective 2.000547e+05, 390 iterations, 0.02 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 200054.672    0  138          - 200054.672      -     -    0s
+H    0     0                    211055.56889 200054.672  5.21%     -    0s
+H    0     0                    211026.90648 200054.672  5.20%     -    0s
+H    0     0                    210997.15428 200054.672  5.19%     -    0s
+
+Cutting planes:
+  Learned: 11
+  Gomory: 64
+  Cover: 54
+  Implied bound: 55
+  Clique: 107
+  MIR: 63
+  Flow cover: 75
+  Flow path: 60
+  Network: 123
+  Relax-and-lift: 78
+
+Explored 1 nodes (390 simplex iterations) in 0.18 seconds (0.02 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 3: 210997 211027 211056 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 2.109971542809e+05, best bound 2.094772681789e+05, gap 0.7203%
+
+User-callback calls 567, time in user-callback 0.00 sec

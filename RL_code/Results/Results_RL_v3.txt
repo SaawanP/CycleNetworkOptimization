@@ -1,0 +1,64 @@
+RL Results v3:
+
+Nueral Net : 
+PolicyNet(
+  (fc1): Linear(in_features=664, out_features=1328, bias=True)
+  (fc2): Linear(in_features=1328, out_features=664, bias=True)
+  (fc3): Linear(in_features=664, out_features=664, bias=True)
+  (fc4): Linear(in_features=664, out_features=333, bias=True)
+  (out): Linear(in_features=333, out_features=333, bias=True)
+)
+
+Implemented Strategies:
+1. BEST Policy tracking every time best J_final achieved
+2. Patience reset, reset to best policy if no improvement every 50 steps
+
+-----------------------------------
+	Balanced
+-----------------------------------
+w = [0.4, 0.3, 0.3]
+
+J_final : 0.1025
+F_final : 70904.0000
+T_final (Hours): 0.0494 	 Mins: 2.96
+C_final : 2.5555e+08
+Episode length (steps): 96
+Termination reason    : STOP
+
+-------------------------------------
+	Flow Focused
+-------------------------------------
+w = [0.8, 0.1, 0.1]
+
+J_final : 0.4603
+F_final : 65164.0000
+T_final (Hours): 0.0612 	 Mins: 3.67
+C_final : 3.2482e+08
+Episode length (steps): 41
+Termination reason    : STOP
+
+
+------------------------------------
+	Time Focused
+------------------------------------
+w = [0.1, 0.8, 0.1]
+
+J_final : -0.0023
+F_final : 60734.0000
+T_final (Hours): 0.0463 	 Mins: 2.78
+C_final : 2.3704e+08
+Episode length (steps): 118
+Termination reason    : STOP
+
+
+------------------------------------
+	Cost Focused
+------------------------------------
+w = [0.1, 0.1, 0.8]
+
+J_final : -0.1527
+F_final : 19916.0000
+T_final (Hours): 0.1389 	 Mins: 8.34
+C_final : 1.3274e+08
+Episode length (steps): 213
+Termination reason    : STOP

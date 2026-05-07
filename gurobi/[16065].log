@@ -1,0 +1,57 @@
+
+Gurobi 13.0.0 (win64) logging started Mon Nov 24 01:34:27 2025
+
+Set parameter LogFile to value "gurobi/[16065].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 1996 rows, 2026 columns and 4706 nonzeros (Min)
+Model fingerprint: 0x67fe2f0a
+Model has 1372 linear objective coefficients
+Variable types: 1013 continuous, 1013 integer (1013 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [3e+00, 2e+04]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [8e-04, 1e+00]
+Presolve removed 1582 rows and 1455 columns
+Presolve time: 0.01s
+Presolved: 414 rows, 571 columns, 1142 nonzeros
+Variable types: 285 continuous, 286 integer (286 binary)
+
+Root relaxation: objective 8.826767e+04, 388 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 88267.6682    0  115          - 88267.6682      -     -    0s
+H    0     0                    91746.720984 88267.6682  3.79%     -    0s
+H    0     0                    91741.592471 88267.6682  3.79%     -    0s
+H    0     0                    91514.541150 88267.6682  3.55%     -    0s
+
+Cutting planes:
+  Learned: 10
+  Gomory: 36
+  Cover: 43
+  Implied bound: 63
+  Clique: 58
+  MIR: 14
+  Flow cover: 34
+  Flow path: 33
+  Network: 41
+  Relax-and-lift: 26
+
+Explored 1 nodes (388 simplex iterations) in 0.25 seconds (0.02 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 3: 91514.5 91741.6 91746.7 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 9.151454114993e+04, best bound 9.062991218271e+04, gap 0.9667%
+
+User-callback calls 634, time in user-callback 0.00 sec

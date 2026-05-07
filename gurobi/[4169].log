@@ -1,0 +1,55 @@
+
+Gurobi 13.0.0 (win64) logging started Mon Nov 24 07:49:45 2025
+
+Set parameter LogFile to value "gurobi/[4169].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 9516 rows, 9740 columns and 22576 nonzeros (Min)
+Model fingerprint: 0x5b2fcd60
+Model has 6644 linear objective coefficients
+Variable types: 4870 continuous, 4870 integer (4870 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 6e+05]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e-04, 1e+00]
+Presolve removed 5420 rows and 4130 columns
+Presolve time: 0.07s
+Presolved: 4096 rows, 5610 columns, 11222 nonzeros
+Variable types: 2804 continuous, 2806 integer (2806 binary)
+
+Root relaxation: objective 1.136502e+06, 4708 iterations, 0.09 seconds (0.08 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1136502.08    0 1291          - 1136502.08      -     -    2s
+H    0     0                    1186510.6813 1136502.08  4.21%     -    2s
+H    0     0                    1186324.9657 1136502.08  4.20%     -    2s
+H    0     0                    1185940.3426 1176067.55  0.83%     -    4s
+
+Cutting planes:
+  Learned: 25
+  Gomory: 5
+  Cover: 202
+  Clique: 605
+  MIR: 2
+  Flow cover: 303
+  Network: 53
+  Relax-and-lift: 10
+
+Explored 1 nodes (4708 simplex iterations) in 4.89 seconds (0.54 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 3: 1.18594e+06 1.18632e+06 1.18651e+06 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 1.185940342595e+06, best bound 1.176067548297e+06, gap 0.8325%
+
+User-callback calls 1574, time in user-callback 0.01 sec

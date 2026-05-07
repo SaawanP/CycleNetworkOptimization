@@ -1,0 +1,57 @@
+
+Gurobi 13.0.0 (win64) logging started Sun Nov 23 15:12:46 2025
+
+Set parameter LogFile to value "gurobi/[16183].log"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+MIPGap  0.01
+
+Optimize a model with 1946 rows, 1986 columns and 4606 nonzeros (Min)
+Model fingerprint: 0x168c268a
+Model has 1352 linear objective coefficients
+Variable types: 993 continuous, 993 integer (993 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [3e-03, 1e+00]
+Presolve removed 1154 rows and 904 columns
+Presolve time: 0.02s
+Presolved: 792 rows, 1082 columns, 2166 nonzeros
+Variable types: 540 continuous, 542 integer (542 binary)
+
+Root relaxation: objective 3.549821e+05, 728 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 354982.147    0  251          - 354982.147      -     -    0s
+H    0     0                    365334.08541 354982.147  2.83%     -    0s
+H    0     0                    365232.19971 354982.147  2.81%     -    0s
+H    0     0                    365094.38695 354982.147  2.77%     -    0s
+
+Cutting planes:
+  Learned: 36
+  Gomory: 86
+  Cover: 93
+  Implied bound: 33
+  Clique: 256
+  MIR: 17
+  Flow cover: 81
+  Flow path: 109
+  Network: 201
+  Relax-and-lift: 128
+
+Explored 1 nodes (728 simplex iterations) in 0.32 seconds (0.04 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 3: 365094 365232 365334 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 3.650943869529e+05, best bound 3.623490159050e+05, gap 0.7520%
+
+User-callback calls 543, time in user-callback 0.00 sec
